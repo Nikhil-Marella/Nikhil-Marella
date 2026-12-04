@@ -1,11 +1,13 @@
 const filterButtons = document.querySelectorAll(".filter-button");
 const projectCards = document.querySelectorAll(".project-card");
 const filterEmpty = document.querySelector("#filter-empty");
-const menuToggle = document.querySelector(".menu-toggle");
-const navigation = document.querySelector("#primary-navigation");
-const year = document.querySelector("#current-year");
+const menuToggle = document.querySelector(".mobile-menu");
+const sidebar = document.querySelector("#sidebar");
+const themeToggle = document.querySelector(".theme-toggle");
+const year = new Date().getFullYear();
 
-year.textContent = new Date().getFullYear();
+document.querySelector("#current-year").textContent = year;
+document.querySelector("#footer-year").textContent = year;
 
 filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
@@ -32,13 +34,23 @@ menuToggle.addEventListener("click", () => {
   const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
   menuToggle.setAttribute("aria-expanded", String(!isExpanded));
   menuToggle.setAttribute("aria-label", isExpanded ? "Open navigation" : "Close navigation");
-  navigation.classList.toggle("is-open", !isExpanded);
+  sidebar.classList.toggle("is-open", !isExpanded);
 });
 
-navigation.querySelectorAll("a").forEach((link) => {
+sidebar.querySelectorAll(".side-link").forEach((link) => {
   link.addEventListener("click", () => {
     menuToggle.setAttribute("aria-expanded", "false");
     menuToggle.setAttribute("aria-label", "Open navigation");
-    navigation.classList.remove("is-open");
+    sidebar.classList.remove("is-open");
+    sidebar.querySelectorAll(".side-link").forEach((item) => {
+      item.classList.toggle("is-current", item === link);
+    });
   });
+});
+
+themeToggle.addEventListener("click", () => {
+  const isDark = document.body.classList.toggle("dark-theme");
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+  themeToggle.querySelector(".theme-label").textContent = isDark ? "Light theme" : "Dark theme";
+  themeToggle.querySelector(".theme-icon").textContent = isDark ? "☼" : "◐";
 });
