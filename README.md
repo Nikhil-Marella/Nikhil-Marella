@@ -3,8 +3,13 @@ I’m exploring the intersection of nanotechnology, computing, and electronics, 
 
 ## Portfolio website
 
-The static portfolio demo is in [`index.html`](index.html). Open it directly in a browser, or run `python -m http.server` from this repository and visit `http://localhost:8000`.
+The static portfolio demo is in [`index.html`](index.html). To preview the GitHub Pages asset paths locally, run `python -m http.server` from the directory above this repository and visit `http://localhost:8000/Nikhil-Marella/`.
 It highlights selected public projects; no private repository details are included.
+
+The Hard Nanos card uses a COMSOL project visual from `Hard_Nanos_HardHaq`; the
+Histogram Fitter card uses a plot captured from the running Streamlit app with
+its built-in Normal sample and fit. IceGame keeps its existing illustration
+until an in-game screenshot is available.
 
 To publish it, enable GitHub Pages in **Settings → Pages** and set the build source to **GitHub Actions**. The workflow deploys on pushes to `main`; it can also be started manually from the Actions tab.
 

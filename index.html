@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Nikhil Marella's portfolio: projects at the intersection of nanotechnology, computing, and electronics."
+      content="Nikhil Marella builds Python analysis tools, COMSOL simulation workflows, and Minecraft datapacks."
     />
     <meta name="theme-color" content="#f4f5f7" />
     <title>Nikhil Marella — Portfolio</title>
-    <link rel="icon" href="/Nikhil-Marella/favicon.svg?v=3" type="image/svg+xml" />
-    <link rel="stylesheet" href="/Nikhil-Marella/styles.css?v=3" />
-    <script src="/Nikhil-Marella/script.js?v=3" defer></script>
+    <link rel="icon" href="/Nikhil-Marella/favicon.svg?v=4" type="image/svg+xml" />
+    <link rel="stylesheet" href="/Nikhil-Marella/styles.css?v=4" />
+    <script src="/Nikhil-Marella/script.js?v=4" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -22,13 +22,13 @@
       <a class="profile" href="#home">
         <span class="avatar" aria-hidden="true">N</span>
         <span class="profile-name">Nikhil Marella</span>
-        <span class="profile-tagline">Computing · Electronics · Nano</span>
+        <span class="profile-tagline">Simulation + analysis</span>
       </a>
       <nav class="side-nav" aria-label="Main navigation">
-        <a class="side-link is-current" href="#home"><span class="nav-icon" aria-hidden="true">⌂</span>Home</a>
-        <a class="side-link" href="#work"><span class="nav-icon" aria-hidden="true">▤</span>Projects</a>
-        <a class="side-link" href="#about"><span class="nav-icon" aria-hidden="true">◉</span>About</a>
-        <a class="side-link" href="#connect"><span class="nav-icon" aria-hidden="true">↗</span>Connect</a>
+        <a class="side-link is-current" href="#home">Home</a>
+        <a class="side-link" href="#work">Projects</a>
+        <a class="side-link" href="#about">About</a>
+        <a class="side-link" href="#connect">Connect</a>
       </nav>
       <div class="sidebar-bottom">
         <div class="social-links" aria-label="Social profiles">
@@ -37,10 +37,9 @@
           <a href="https://instagram.com/niks.marella" target="_blank" rel="noreferrer" aria-label="Instagram">ig</a>
         </div>
         <button class="theme-toggle" type="button" aria-pressed="false">
-          <span class="theme-icon" aria-hidden="true">◐</span>
           <span class="theme-label">Dark theme</span>
         </button>
-        <p class="sidebar-note">Made with curiosity.<br /><span>© <span id="current-year">2026</span> Nikhil Marella</span></p>
+        <p class="sidebar-note">© <span id="current-year">2026</span> Nikhil Marella</p>
       </div>
     </aside>
 
@@ -54,14 +53,12 @@
 
       <div class="content">
         <header class="page-header" id="home">
-          <p class="breadcrumbs">Portfolio <span>/</span> Home</p>
           <div class="header-row">
             <div>
-              <p class="eyebrow"><span class="status-dot"></span> A curious maker</p>
               <h1>Hi, I'm Nikhil<span class="heading-period">.</span></h1>
               <p class="page-intro">
-                Exploring the space where nanotechnology, computing, and electronics meet.
-                I like understanding how systems work, then building something with what I learn.
+                I build Python tools for simulation and data analysis, and Minecraft datapacks.
+                Recent work includes ion-trap optimization and statistical distribution fitting.
               </p>
             </div>
             <div class="header-art" aria-hidden="true">
@@ -74,17 +71,16 @@
               <span class="art-node node-c"></span>
             </div>
           </div>
-          <div class="header-meta"><span>Independent projects</span><span>Research-minded · Build-focused</span></div>
+          <div class="header-meta"><span>Open-source projects</span><span>Three selected repositories</span></div>
         </header>
 
         <section class="work-section" id="work" aria-labelledby="work-title">
           <div class="section-title-row">
             <div>
-              <p class="eyebrow">01 / Selected work</p>
-              <h2 id="work-title">Projects</h2>
+              <h2 id="work-title"><span class="section-index" aria-hidden="true">01 /</span>Projects</h2>
             </div>
             <a class="all-projects" href="https://github.com/Nikhil-Marella?tab=repositories" target="_blank" rel="noreferrer">
-              All repositories <span aria-hidden="true">↗</span>
+              All repositories
             </a>
           </div>
           <div class="filters" role="group" aria-label="Filter projects">
@@ -96,41 +92,45 @@
 
           <div class="project-list">
             <article class="project-card" data-category="simulation">
-              <div class="project-visual visual-ion" aria-hidden="true">
-                <span class="visual-index">01</span>
-                <span class="field-ring ring-one"></span><span class="field-ring ring-two"></span>
-                <span class="field-axis axis-one"></span><span class="field-axis axis-two"></span>
-                <span class="ion-particle"></span>
-                <span class="electrode electrode-left"></span><span class="electrode electrode-right"></span>
-                <span class="visual-caption">RF / DC — Yb+</span>
-              </div>
+              <figure class="project-visual project-visual-image hard-nanos-visual">
+                <img
+                  src="/Nikhil-Marella/assets/hard-nanos-comsol.png?v=1"
+                  alt="Rendered full-assembly ion-trap model from the Hard Nanos project"
+                  width="408"
+                  height="392"
+                  loading="lazy"
+                />
+                <figcaption>COMSOL / FULL ASSEMBLY</figcaption>
+              </figure>
               <div class="project-content">
                 <div class="project-meta"><span>SIMULATION</span><span>2025</span></div>
                 <h3>Hard Nanos</h3>
-                <p>Optimizing a Paul trap for stable ion confinement, combining COMSOL simulations with Python-based parameter search.</p>
+                <p>Runs a Python parameter search across COMSOL Paul-trap simulations to improve ion confinement.</p>
                 <div class="tag-list"><span>Python</span><span>COMSOL</span><span>Streamlit</span></div>
                 <a class="project-link" href="https://github.com/Nikhil-Marella/Hard_Nanos_HardHaq" target="_blank" rel="noreferrer">
-                  Explore project <span aria-hidden="true">↗</span>
+                  View repository
                 </a>
               </div>
             </article>
 
             <article class="project-card" data-category="data">
-              <div class="project-visual visual-histogram" aria-hidden="true">
-                <span class="visual-index">02</span>
-                <div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-                <svg class="chart-curve" viewBox="0 0 360 150" preserveAspectRatio="none">
-                  <path d="M5 137 C60 137 76 129 105 93 C133 58 147 20 183 15 C220 10 238 61 261 92 C285 124 302 137 355 137" />
-                </svg>
-                <span class="visual-caption">DISTRIBUTION / FIT</span>
-              </div>
+              <figure class="project-visual project-visual-image histogram-visual">
+                <img
+                  src="/Nikhil-Marella/assets/histogram-fitter-normal-fit.png?v=1"
+                  alt="Histogram Fitter output showing a Normal curve fitted to 500 generated samples"
+                  width="646"
+                  height="419"
+                  loading="lazy"
+                />
+                <figcaption>NORMAL FIT / n=500</figcaption>
+              </figure>
               <div class="project-content">
                 <div class="project-meta"><span>DATA TOOLS</span><span>PYTHON</span></div>
                 <h3>Histogram Fitter</h3>
-                <p>A Streamlit app for fitting statistical distributions, exploring data, and comparing fit quality at a glance.</p>
+                <p>Fits statistical distributions to uploaded or generated data, then plots the fit and reports quality metrics.</p>
                 <div class="tag-list"><span>Python</span><span>SciPy</span><span>Streamlit</span></div>
                 <a class="project-link" href="https://github.com/Nikhil-Marella/HistogramFitter" target="_blank" rel="noreferrer">
-                  Explore project <span aria-hidden="true">↗</span>
+                  View repository
                 </a>
               </div>
             </article>
@@ -144,41 +144,38 @@
               <div class="project-content">
                 <div class="project-meta"><span>PLAY</span><span>MINECRAFT</span></div>
                 <h3>IceGame</h3>
-                <p>A Minecraft datapack that turns movement into a frosty trail, with per-player controls for placing and clearing ice.</p>
+                <p>A Minecraft datapack that lays temporary ice beneath players and includes a shovel-based cleanup mode.</p>
                 <div class="tag-list"><span>mcfunction</span><span>Datapack</span><span>Game design</span></div>
                 <a class="project-link" href="https://github.com/Nikhil-Marella/icegame" target="_blank" rel="noreferrer">
-                  Explore project <span aria-hidden="true">↗</span>
+                  View repository
                 </a>
               </div>
             </article>
           </div>
-          <p class="filter-empty" id="filter-empty" hidden>No projects in this category yet.</p>
+          <p class="filter-empty" id="filter-empty" role="status" aria-live="polite" hidden>No projects match this filter.</p>
         </section>
 
         <section class="about-section" id="about" aria-labelledby="about-title">
-          <p class="eyebrow">02 / About</p>
-          <h2 id="about-title">Curiosity is a pretty good starting point<span class="heading-period">.</span></h2>
+          <h2 id="about-title"><span class="section-index" aria-hidden="true">02 /</span>What I build<span class="heading-period">.</span></h2>
           <p>
-            I'm drawn to the places where disciplines overlap — where a physical system
-            can be modeled, measured, and made into something interactive. My projects
-            range from scientific optimization to useful data tools and playful experiments.
+            Hard Nanos uses a Python parameter search with COMSOL simulation results to
+            optimize a Paul trap. Histogram Fitter is a Streamlit app for comparing
+            statistical fits and their quality metrics.
           </p>
           <a class="project-link" href="https://www.linkedin.com/in/nikhilmarella/" target="_blank" rel="noreferrer">
-            More about me on LinkedIn <span aria-hidden="true">↗</span>
+            More about me on LinkedIn
           </a>
         </section>
 
         <section class="connect-section" id="connect" aria-labelledby="connect-title">
-          <p class="eyebrow">03 / Connect</p>
-          <h2 id="connect-title">Let's make something interesting.</h2>
-          <p>Have a question or an idea? Find me around the web.</p>
+          <h2 id="connect-title"><span class="section-index" aria-hidden="true">03 /</span>Get in touch</h2>
+          <p>Find me on GitHub, LinkedIn, or Instagram.</p>
           <div class="connect-links">
-            <a href="https://github.com/Nikhil-Marella" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
-            <a href="https://www.linkedin.com/in/nikhilmarella/" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
-            <a href="https://instagram.com/niks.marella" target="_blank" rel="noreferrer">Instagram <span>↗</span></a>
+            <a href="https://github.com/Nikhil-Marella" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/nikhilmarella/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://instagram.com/niks.marella" target="_blank" rel="noreferrer">Instagram</a>
           </div>
         </section>
-        <footer class="page-footer"><span>© <span id="footer-year">2026</span> Nikhil Marella</span><a href="#home">Back to top ↑</a></footer>
       </div>
     </main>
   </body>

@@ -7,7 +7,6 @@ const themeToggle = document.querySelector(".theme-toggle");
 const year = new Date().getFullYear();
 
 document.querySelector("#current-year").textContent = year;
-document.querySelector("#footer-year").textContent = year;
 
 filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
@@ -52,5 +51,4 @@ themeToggle.addEventListener("click", () => {
   const isDark = document.body.classList.toggle("dark-theme");
   themeToggle.setAttribute("aria-pressed", String(isDark));
   themeToggle.querySelector(".theme-label").textContent = isDark ? "Light theme" : "Dark theme";
-  themeToggle.querySelector(".theme-icon").textContent = isDark ? "☼" : "◐";
 });
