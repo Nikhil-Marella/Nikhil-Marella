@@ -99,18 +99,15 @@ h1, h2, h3, p { margin-top: 0; }
 .tag-list span { padding: 3px 7px; border-radius: 2px; background: #f0f2f4; color: #758089; font-family: var(--mono); font-size: 8px; }
 .project-link { margin-top: auto; color: var(--accent); font-size: 10px; font-weight: 600; }
 .mechatronics-section { padding-top: 37px; }
-.mechatronics-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; margin-top: 19px; }
-.mechatronics-card { display: flex; min-height: 265px; flex-direction: column; padding: 21px 22px 18px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
-.mechatronics-card-text { grid-column: 1 / -1; min-height: 225px; }
-.mechatronics-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
-.mechatronics-kicker { color: var(--accent); font-family: var(--mono); font-size: 8px; letter-spacing: .08em; }
-.mechatronics-card h3 { margin: 6px 0 10px; font-size: 18px; letter-spacing: -.03em; line-height: 1.35; }
-.topic-mark { display: grid; width: 42px; height: 42px; flex: 0 0 42px; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--muted); font-family: var(--mono); font-size: 8px; }
-.mechatronics-card > p { margin-bottom: 12px; color: #707b83; font-size: 11px; line-height: 1.75; }
-.study-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: auto 0 12px; }
-.study-details div { display: flex; flex-direction: column; min-height: 48px; justify-content: center; padding: 7px 9px; border-left: 2px solid var(--accent); background: var(--surface-soft); }
-.study-details strong { color: var(--ink); font-size: 9px; }
-.study-details span { color: var(--muted); font-size: 9px; }
+.mechatronics-project-list { margin-top: 19px; }
+.mechatronics-visual img { object-fit: cover; object-position: center top; }
+.mechatronics-project-text .visual-robot { background: #dce6df; }
+.robot-summary { position: relative; width: 145px; height: 120px; }
+.robot-anchor { position: absolute; top: 15px; left: 8px; width: 129px; height: 7px; border-radius: 4px; background: #58766b; }
+.robot-string { position: absolute; top: 20px; width: 1px; height: 82px; background: #82978d; transform-origin: top; }
+.robot-string-a { left: 29px; transform: rotate(-19deg); }
+.robot-string-b { right: 29px; transform: rotate(19deg); }
+.robot-body { position: absolute; bottom: 11px; left: 50%; display: grid; width: 55px; height: 32px; place-items: center; border: 2px solid #58766b; border-radius: 3px; background: #edf3ef; color: #58766b; font-family: var(--mono); font-size: 10px; transform: translateX(-50%); }
 .filter-empty { color: var(--muted); font-size: 12px; }
 .about-section, .connect-section { margin-top: 38px; padding: 23px 25px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
 .about-section h2, .connect-section h2 { font-size: 22px; }

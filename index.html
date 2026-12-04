@@ -85,120 +85,91 @@
             </a>
           </div>
 
-          <div class="mechatronics-grid">
-            <article class="mechatronics-card">
-              <div class="mechatronics-card-head">
-                <div>
-                  <span class="mechatronics-kicker">DC MOTOR CONTROL / 01</span>
-                  <h3>Using a DC Motor in MATLAB</h3>
-                </div>
-                <span class="topic-mark" aria-hidden="true">PWM</span>
+          <div class="project-list mechatronics-project-list">
+            <article class="project-card mechatronics-project">
+              <figure class="project-visual project-visual-image mechatronics-visual">
+                <img src="/Nikhil-Marella/assets/mechatlab-preview.png?v=5" alt="Preview of the Using a DC Motor in MATLAB portfolio page" width="960" height="720" loading="lazy" />
+                <figcaption>MATLAB / PWM RESPONSE</figcaption>
+              </figure>
+              <div class="project-content">
+                <div class="project-meta"><span>DC MOTOR CONTROL</span><span>01</span></div>
+                <h3>Using a DC Motor in MATLAB</h3>
+                <p>Tested PWM commands, mapped motor dead bands, and generated raw and monotonic speed-response data.</p>
+                <div class="tag-list"><span>MATLAB</span><span>PWM</span><span>Arduino</span></div>
+                <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/using-a-dc-motor-in-matlab" target="_blank" rel="noreferrer">
+                  View full study
+                </a>
               </div>
-              <p>
-                Pulse Width Modulation switches a motor signal between high and low states over a set period.
-                Duty cycle controls motor strength and speed, while the dead band is the range where the motor
-                cannot overcome static friction.
-              </p>
-              <div class="study-details">
-                <div><strong>Test setup</strong><span>Steady-state motor response</span></div>
-                <div><strong>Processing</strong><span>Raw and monotonic data</span></div>
-              </div>
-              <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/using-a-dc-motor-in-matlab" target="_blank" rel="noreferrer">
-                Open MATLAB study
-              </a>
             </article>
 
-            <article class="mechatronics-card">
-              <div class="mechatronics-card-head">
-                <div>
-                  <span class="mechatronics-kicker">SIMULATION / 02</span>
-                  <h3>DC Motor Control in Simulink</h3>
-                </div>
-                <span class="topic-mark" aria-hidden="true">PID</span>
+            <article class="project-card mechatronics-project">
+              <figure class="project-visual project-visual-image mechatronics-visual">
+                <img src="/Nikhil-Marella/assets/simulink-preview.png?v=5" alt="Preview of the DC Motor Control in Simulink portfolio page" width="960" height="720" loading="lazy" />
+                <figcaption>SIMULINK / BLOCK DIAGRAM</figcaption>
+              </figure>
+              <div class="project-content">
+                <div class="project-meta"><span>SIMULATION</span><span>02</span></div>
+                <h3>DC Motor Control in Simulink</h3>
+                <p>Designed a lookup-table motor controller that maps desired speed to PWM and runs directly on the Arduino Nano 33 IoT.</p>
+                <div class="tag-list"><span>Simulink</span><span>Lookup table</span><span>Arduino</span></div>
+                <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/designing-dc-motor-control-systems-in-simulink" target="_blank" rel="noreferrer">
+                  View full study
+                </a>
               </div>
-              <p>
-                Designed a motor-control model that converts a desired speed into a PWM command. A sinewave
-                supplies the speed input, a lookup table maps speed to PWM, and gain and scope blocks scale,
-                visualize, and send the command to the Arduino motor carrier.
-              </p>
-              <div class="study-details">
-                <div><strong>Peak input</strong><span>290 rpm sinewave</span></div>
-                <div><strong>Output range</strong><span>-100 to 100 PWM</span></div>
-              </div>
-              <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/designing-dc-motor-control-systems-in-simulink" target="_blank" rel="noreferrer">
-                Open Simulink study
-              </a>
             </article>
 
-            <article class="mechatronics-card mechatronics-card-text">
-              <div class="mechatronics-card-head">
-                <div>
-                  <span class="mechatronics-kicker">DRAWING ROBOT / 03</span>
-                  <h3>Controlling Movement and Torque Limits</h3>
+            <article class="project-card mechatronics-project mechatronics-project-text">
+              <div class="project-visual visual-robot" aria-label="Text-only drawing robot summary">
+                <span class="visual-index">03</span>
+                <div class="robot-summary" aria-hidden="true">
+                  <span class="robot-anchor"></span>
+                  <span class="robot-string robot-string-a"></span>
+                  <span class="robot-string robot-string-b"></span>
+                  <span class="robot-body">XYZ</span>
                 </div>
-                <span class="topic-mark" aria-hidden="true">XYZ</span>
+                <span class="visual-caption">MOVEMENT + TORQUE / TEXT ONLY</span>
               </div>
-              <p>
-                The robot's position is determined from string lengths, spool radius, encoder rotation,
-                and the distance between anchor points. String-length changes become coordinate changes,
-                and closed-loop PID control adjusts motor direction and speed.
-              </p>
-              <p>
-                Torque limits were calculated with stall torque and the robot's force balance. A grid of
-                whiteboard coordinates was filtered to remove positions that exceeded 30 percent of either
-                motor's maximum torque.
-              </p>
-              <div class="study-details">
-                <div><strong>Servo test</strong><span>Pen-up and pen-down positions</span></div>
-                <div><strong>Safety limit</strong><span>30% of maximum torque</span></div>
+              <div class="project-content">
+                <div class="project-meta"><span>DRAWING ROBOT</span><span>03</span></div>
+                <h3>Controlling Movement and Torque Limits</h3>
+                <p>Calculated string and coordinate changes, closed-loop PID behavior, and safe motor-torque regions across the whiteboard.</p>
+                <div class="tag-list"><span>MATLAB</span><span>PID</span><span>Encoders</span></div>
+                <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/drawing-robot-controlling-motor-movement-and-calculating-torque-limits" target="_blank" rel="noreferrer">
+                  View full study
+                </a>
               </div>
-              <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/drawing-robot-controlling-motor-movement-and-calculating-torque-limits" target="_blank" rel="noreferrer">
-                Open robot study
-              </a>
             </article>
 
-            <article class="mechatronics-card">
-              <div class="mechatronics-card-head">
-                <div>
-                  <span class="mechatronics-kicker">IMAGE PROCESSING / 04</span>
-                  <h3>Turning a Picture into Robot Paths</h3>
-                </div>
-                <span class="topic-mark" aria-hidden="true">IMG</span>
+            <article class="project-card mechatronics-project">
+              <figure class="project-visual project-visual-image mechatronics-visual">
+                <img src="/Nikhil-Marella/assets/image-processing-preview.png?v=5" alt="Preview of the Image Processing portfolio page" width="960" height="720" loading="lazy" />
+                <figcaption>IMAGE PROCESSING / TOOLCHAIN</figcaption>
+              </figure>
+              <div class="project-content">
+                <div class="project-meta"><span>IMAGE PROCESSING</span><span>04</span></div>
+                <h3>Turning a Picture into Robot Paths</h3>
+                <p>Converted images into grayscale, binary, and one-pixel traces, then transformed optimized segments into physical robot paths.</p>
+                <div class="tag-list"><span>MATLAB</span><span>bwmorph</span><span>Routing</span></div>
+                <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/image-processing" target="_blank" rel="noreferrer">
+                  View full study
+                </a>
               </div>
-              <p>
-                Converted an image to grayscale and binary, removed isolated pixels, and thinned lines to
-                one-pixel width. Boundary tracing produced ordered points, which were grouped into segments,
-                merged, transformed into meters, optimized, and sent to the drawing robot.
-              </p>
-              <div class="study-details">
-                <div><strong>Processing</strong><span>Scale, trace, and thin</span></div>
-                <div><strong>Output</strong><span>Optimized drawing segments</span></div>
-              </div>
-              <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/image-processing" target="_blank" rel="noreferrer">
-                Open image-processing study
-              </a>
             </article>
 
-            <article class="mechatronics-card">
-              <div class="mechatronics-card-head">
-                <div>
-                  <span class="mechatronics-kicker">RESEARCH / 05</span>
-                  <h3>Explore Expert Systems</h3>
-                </div>
-                <span class="topic-mark" aria-hidden="true">AI</span>
+            <article class="project-card mechatronics-project">
+              <figure class="project-visual project-visual-image mechatronics-visual">
+                <img src="/Nikhil-Marella/assets/expert-systems-preview.png?v=5" alt="Preview of the Explore Expert Systems portfolio page" width="960" height="720" loading="lazy" />
+                <figcaption>RESEARCH / EXPERT SYSTEMS</figcaption>
+              </figure>
+              <div class="project-content">
+                <div class="project-meta"><span>RESEARCH</span><span>05</span></div>
+                <h3>Explore Expert Systems</h3>
+                <p>Researched decision-making systems and particle-physics applications using MATLAB and the CMS workflow at CERN.</p>
+                <div class="tag-list"><span>AI</span><span>MATLAB</span><span>CERN</span></div>
+                <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/explore-expert-systems" target="_blank" rel="noreferrer">
+                  View full study
+                </a>
               </div>
-              <p>
-                Expert systems use compiled knowledge bases and inference engines to answer domain-specific
-                questions. They have knowledge, inference, acquisition, interface, and explanation components,
-                and are commonly used in medicine, finance, and engineering.
-              </p>
-              <p>
-                The research featured Dr. Sergei Gleyzer's particle-physics collaboration and the CMS system
-                at CERN's Large Hadron Collider, where MATLAB and machine-learning algorithms interpret collision data.
-              </p>
-              <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/explore-expert-systems" target="_blank" rel="noreferrer">
-                Open expert-systems study
-              </a>
             </article>
           </div>
         </section>
