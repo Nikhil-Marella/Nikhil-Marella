@@ -98,6 +98,19 @@ h1, h2, h3, p { margin-top: 0; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
 .tag-list span { padding: 3px 7px; border-radius: 2px; background: #f0f2f4; color: #758089; font-family: var(--mono); font-size: 8px; }
 .project-link { margin-top: auto; color: var(--accent); font-size: 10px; font-weight: 600; }
+.mechatronics-section { padding-top: 37px; }
+.mechatronics-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; margin-top: 19px; }
+.mechatronics-card { display: flex; min-height: 265px; flex-direction: column; padding: 21px 22px 18px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
+.mechatronics-card-text { grid-column: 1 / -1; min-height: 225px; }
+.mechatronics-card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.mechatronics-kicker { color: var(--accent); font-family: var(--mono); font-size: 8px; letter-spacing: .08em; }
+.mechatronics-card h3 { margin: 6px 0 10px; font-size: 18px; letter-spacing: -.03em; line-height: 1.35; }
+.topic-mark { display: grid; width: 42px; height: 42px; flex: 0 0 42px; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--muted); font-family: var(--mono); font-size: 8px; }
+.mechatronics-card > p { margin-bottom: 12px; color: #707b83; font-size: 11px; line-height: 1.75; }
+.study-details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: auto 0 12px; }
+.study-details div { display: flex; flex-direction: column; min-height: 48px; justify-content: center; padding: 7px 9px; border-left: 2px solid var(--accent); background: var(--surface-soft); }
+.study-details strong { color: var(--ink); font-size: 9px; }
+.study-details span { color: var(--muted); font-size: 9px; }
 .filter-empty { color: var(--muted); font-size: 12px; }
 .about-section, .connect-section { margin-top: 38px; padding: 23px 25px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); }
 .about-section h2, .connect-section h2 { font-size: 22px; }
@@ -130,6 +143,8 @@ body.dark-theme .tag-list span { background: #353c42; color: #b4bdc4; }
 body.dark-theme .social-links a { border-color: var(--line); color: #bec7cd; }
 body.dark-theme .theme-toggle { color: #c4ccd2; }
 body.dark-theme .project-visual-image figcaption { border-color: var(--line); }
+body.dark-theme .mechatronics-card > p { color: #adb6bd; }
+body.dark-theme .study-details strong { color: var(--ink); }
 
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
@@ -172,6 +187,11 @@ body.dark-theme .project-visual-image figcaption { border-color: var(--line); }
   .page-intro { font-size: 12px; }
   .header-meta { gap: 12px; font-size: 8px; }
   .header-meta span:last-child { text-align: right; }
+  .mechatronics-section { padding-top: 27px; }
+  .mechatronics-grid { grid-template-columns: 1fr; gap: 11px; margin-top: 14px; }
+  .mechatronics-card, .mechatronics-card-text { grid-column: auto; min-height: 0; padding: 17px; }
+  .mechatronics-card h3 { font-size: 17px; }
+  .topic-mark { width: 38px; height: 38px; flex-basis: 38px; }
   .work-section { padding-top: 27px; }
   .section-title-row h2 { font-size: 24px; }
   .filters { gap: 5px; margin-top: 14px; }
@@ -207,6 +227,15 @@ body.dark-theme .project-visual-image figcaption { border-color: var(--line); }
   .page-header h1 { margin-top: 5px; font-size: 27pt; }
   .page-intro { max-width: 100%; font-size: 10pt; }
   .header-meta { margin-top: 8px; }
+  .mechatronics-section { padding-top: 18px; }
+  .mechatronics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+  .mechatronics-card { min-height: 0; padding: 12px 13px; break-inside: avoid; page-break-inside: avoid; }
+  .mechatronics-card-text { grid-column: 1 / -1; }
+  .mechatronics-card h3 { margin: 3px 0 6px; font-size: 12pt; }
+  .mechatronics-card > p { margin-bottom: 6px; font-size: 8pt; line-height: 1.55; }
+  .topic-mark { width: 32px; height: 32px; flex-basis: 32px; }
+  .study-details { gap: 5px; margin-bottom: 6px; }
+  .study-details div { min-height: 38px; padding: 5px 7px; }
   .work-section { padding-top: 18px; }
   .project-list { gap: 8px; }
   .project-card { min-height: 0; grid-template-columns: 175px 1fr; break-inside: avoid; page-break-inside: avoid; box-shadow: none; }

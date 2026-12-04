@@ -26,6 +26,7 @@
       </a>
       <nav class="side-nav" aria-label="Main navigation">
         <a class="side-link is-current" href="#home">Home</a>
+        <a class="side-link" href="#mechatronics">Mechatronics</a>
         <a class="side-link" href="#work">Projects</a>
         <a class="side-link" href="#about">About</a>
         <a class="side-link" href="#connect">Connect</a>
@@ -74,10 +75,138 @@
           <div class="header-meta"><span>Open-source projects</span><span>Three selected repositories</span></div>
         </header>
 
+        <section class="mechatronics-section" id="mechatronics" aria-labelledby="mechatronics-title">
+          <div class="section-title-row">
+            <div>
+              <h2 id="mechatronics-title"><span class="section-index" aria-hidden="true">01 /</span>Mechatronics 35</h2>
+            </div>
+            <a class="all-projects" href="https://sites.google.com/view/mechatronics35portfolio" target="_blank" rel="noreferrer">
+              Original portfolio
+            </a>
+          </div>
+
+          <div class="mechatronics-grid">
+            <article class="mechatronics-card">
+              <div class="mechatronics-card-head">
+                <div>
+                  <span class="mechatronics-kicker">DC MOTOR CONTROL / 01</span>
+                  <h3>Using a DC Motor in MATLAB</h3>
+                </div>
+                <span class="topic-mark" aria-hidden="true">PWM</span>
+              </div>
+              <p>
+                Pulse Width Modulation switches a motor signal between high and low states over a set period.
+                Duty cycle controls motor strength and speed, while the dead band is the range where the motor
+                cannot overcome static friction.
+              </p>
+              <div class="study-details">
+                <div><strong>Test setup</strong><span>Steady-state motor response</span></div>
+                <div><strong>Processing</strong><span>Raw and monotonic data</span></div>
+              </div>
+              <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/using-a-dc-motor-in-matlab" target="_blank" rel="noreferrer">
+                Open MATLAB study
+              </a>
+            </article>
+
+            <article class="mechatronics-card">
+              <div class="mechatronics-card-head">
+                <div>
+                  <span class="mechatronics-kicker">SIMULATION / 02</span>
+                  <h3>DC Motor Control in Simulink</h3>
+                </div>
+                <span class="topic-mark" aria-hidden="true">PID</span>
+              </div>
+              <p>
+                Designed a motor-control model that converts a desired speed into a PWM command. A sinewave
+                supplies the speed input, a lookup table maps speed to PWM, and gain and scope blocks scale,
+                visualize, and send the command to the Arduino motor carrier.
+              </p>
+              <div class="study-details">
+                <div><strong>Peak input</strong><span>290 rpm sinewave</span></div>
+                <div><strong>Output range</strong><span>-100 to 100 PWM</span></div>
+              </div>
+              <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/designing-dc-motor-control-systems-in-simulink" target="_blank" rel="noreferrer">
+                Open Simulink study
+              </a>
+            </article>
+
+            <article class="mechatronics-card mechatronics-card-text">
+              <div class="mechatronics-card-head">
+                <div>
+                  <span class="mechatronics-kicker">DRAWING ROBOT / 03</span>
+                  <h3>Controlling Movement and Torque Limits</h3>
+                </div>
+                <span class="topic-mark" aria-hidden="true">XYZ</span>
+              </div>
+              <p>
+                The robot's position is determined from string lengths, spool radius, encoder rotation,
+                and the distance between anchor points. String-length changes become coordinate changes,
+                and closed-loop PID control adjusts motor direction and speed.
+              </p>
+              <p>
+                Torque limits were calculated with stall torque and the robot's force balance. A grid of
+                whiteboard coordinates was filtered to remove positions that exceeded 30 percent of either
+                motor's maximum torque.
+              </p>
+              <div class="study-details">
+                <div><strong>Servo test</strong><span>Pen-up and pen-down positions</span></div>
+                <div><strong>Safety limit</strong><span>30% of maximum torque</span></div>
+              </div>
+              <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/drawing-robot-controlling-motor-movement-and-calculating-torque-limits" target="_blank" rel="noreferrer">
+                Open robot study
+              </a>
+            </article>
+
+            <article class="mechatronics-card">
+              <div class="mechatronics-card-head">
+                <div>
+                  <span class="mechatronics-kicker">IMAGE PROCESSING / 04</span>
+                  <h3>Turning a Picture into Robot Paths</h3>
+                </div>
+                <span class="topic-mark" aria-hidden="true">IMG</span>
+              </div>
+              <p>
+                Converted an image to grayscale and binary, removed isolated pixels, and thinned lines to
+                one-pixel width. Boundary tracing produced ordered points, which were grouped into segments,
+                merged, transformed into meters, optimized, and sent to the drawing robot.
+              </p>
+              <div class="study-details">
+                <div><strong>Processing</strong><span>Scale, trace, and thin</span></div>
+                <div><strong>Output</strong><span>Optimized drawing segments</span></div>
+              </div>
+              <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/image-processing" target="_blank" rel="noreferrer">
+                Open image-processing study
+              </a>
+            </article>
+
+            <article class="mechatronics-card">
+              <div class="mechatronics-card-head">
+                <div>
+                  <span class="mechatronics-kicker">RESEARCH / 05</span>
+                  <h3>Explore Expert Systems</h3>
+                </div>
+                <span class="topic-mark" aria-hidden="true">AI</span>
+              </div>
+              <p>
+                Expert systems use compiled knowledge bases and inference engines to answer domain-specific
+                questions. They have knowledge, inference, acquisition, interface, and explanation components,
+                and are commonly used in medicine, finance, and engineering.
+              </p>
+              <p>
+                The research featured Dr. Sergei Gleyzer's particle-physics collaboration and the CMS system
+                at CERN's Large Hadron Collider, where MATLAB and machine-learning algorithms interpret collision data.
+              </p>
+              <a class="project-link" href="https://sites.google.com/view/mechatronics35portfolio/explore-expert-systems" target="_blank" rel="noreferrer">
+                Open expert-systems study
+              </a>
+            </article>
+          </div>
+        </section>
+
         <section class="work-section" id="work" aria-labelledby="work-title">
           <div class="section-title-row">
             <div>
-              <h2 id="work-title"><span class="section-index" aria-hidden="true">01 /</span>Projects</h2>
+              <h2 id="work-title"><span class="section-index" aria-hidden="true">02 /</span>Projects</h2>
             </div>
             <a class="all-projects" href="https://github.com/Nikhil-Marella?tab=repositories" target="_blank" rel="noreferrer">
               All repositories
@@ -156,7 +285,7 @@
         </section>
 
         <section class="about-section" id="about" aria-labelledby="about-title">
-          <h2 id="about-title"><span class="section-index" aria-hidden="true">02 /</span>What I build<span class="heading-period">.</span></h2>
+          <h2 id="about-title"><span class="section-index" aria-hidden="true">03 /</span>What I build<span class="heading-period">.</span></h2>
           <p>
             Hard Nanos uses a Python parameter search with COMSOL simulation results to
             optimize a Paul trap. Histogram Fitter is a Streamlit app for comparing
@@ -168,7 +297,7 @@
         </section>
 
         <section class="connect-section" id="connect" aria-labelledby="connect-title">
-          <h2 id="connect-title"><span class="section-index" aria-hidden="true">03 /</span>Get in touch</h2>
+          <h2 id="connect-title"><span class="section-index" aria-hidden="true">04 /</span>Get in touch</h2>
           <p>Find me on GitHub, LinkedIn, or Instagram.</p>
           <div class="connect-links">
             <a href="https://github.com/Nikhil-Marella" target="_blank" rel="noreferrer">GitHub</a>
