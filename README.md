@@ -6,6 +6,9 @@ I’m exploring the intersection of nanotechnology, computing, and electronics, 
 The static portfolio demo is in [`index.html`](index.html). Open it directly in a browser, or run `python -m http.server` from this repository and visit `http://localhost:8000`.
 It highlights selected public projects; no private repository details are included.
 
+To publish it, enable GitHub Pages in **Settings → Pages** and set the build source to **GitHub Actions**. The workflow deploys on pushes to `main`; it can also be started manually from the Actions tab.
+
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/niks.marella) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhilmarella/)
 
